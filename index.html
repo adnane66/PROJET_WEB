@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu Pierre • Feuille • Ciseaux</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="indexstyle.css">
+</head>
+<body>
+
+    
+<!-- SECTION 1 : Description -->
+<section class="description">
+    <h1>Pierre • Feuille • Ciseaux</h1>
+    <p>
+        Bienvenue dans ce mini-jeu classique ! Choisissez entre pierre, feuille ou ciseaux
+        et affrontez l'ordinateur dans une série rapide et amusante.
+    </p>
+    <p>
+        Le jeu se joue en mode <strong>Best of 3</strong> : le premier joueur à remporter deux manches gagne la partie.
+        Chaque choix compte, alors réfléchissez bien avant de cliquer !
+    </p>
+    <p>
+        Amusez-vous et essayez de battre l'ordinateur à chaque série. Observez ses choix et essayez de deviner ses stratégies !
+    </p>
+</section>
+
+<!-- SECTION 2 : Régles -->
+<section class="regles">
+    <h2>Règles du jeu :</h2>
+    <p>
+        Le principe est simple, mais chaque manche peut être décisive. Voici comment ça fonctionne :
+    </p>
+    <ul>
+        <li>La <strong>pierre</strong> écrase les ciseaux 🥊.</li>
+        <li>La <strong>feuille</strong> recouvre la pierre 📝.</li>
+        <li>Les <strong>ciseaux</strong> coupent la feuille ✂️.</li>
+        <li>Si vous et l'ordinateur choisissez la même option, la manche est une <strong>égalité</strong>.</li>
+        <li>Le jeu se joue en <strong>Best of Three</strong> : le premier à 2 points gagne la série.</li>
+    </ul>
+    <p>
+        Prenez votre temps pour réfléchir, mais n'oubliez pas : l'ordinateur peut surprendre avec des choix aléatoires !
+        Chaque manche est une nouvelle opportunité de gagner.
+    </p>
+</section>
+
+
+    <!-- SECTION 3 : Jeu -->
+    <section class="jeu">
+        <h2>Commencez la partie (Best of 3) :</h2>
+
+        <div class="score-board">
+            <div class="score">
+                <span id="user-score">0</span>
+                <p>Vous</p>
+            </div>
+            <div class="score">
+                <span id="computer-score">0</span>
+                <p>Ordinateur</p>
+            </div>
+        </div>
+
+        <div class="choices">
+            <button class="choice" id="pierre" >🥊</button>
+            <button class="choice" id="feuille">📝</button>
+            <button class="choice" id="ciseaux">✂️</button>
+        </div>
+
+        <p class="result" id="result">Faites votre choix !</p>
+         
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
